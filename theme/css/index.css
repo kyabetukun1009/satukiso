@@ -56,7 +56,7 @@ main{
   width:100%;
   padding :0 calc((100% - 1062px) / 2) !important;
 }
-.swiper-lazy,.swiper-done{
+.swiper-load,.swiper-lazy,.swiper-done{
   aspect-ratio: 16/9;
   max-width: 1062px;
   width: 100%;

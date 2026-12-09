@@ -29,8 +29,11 @@ function swiper() {
 	let t = document.createElement("script");
 	t.src = "https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js";
 	t.onload = function() {
-		// document.querySelector("div.beforeSwiper").remove();
-		// document.querySelector("div.sw").insertAdjacentHTML("afterbegin", n);
+		const swiper = `<div class="swiper-wrapper"><div class="swiper-slide"><img src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/dammy.png" data-src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/satukiso.png" class="swiper-lazy" alt="五月荘外観の写真"></div><div class="swiper-slide"><img src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/dammy.png" data-src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/bed.png" class="swiper-lazy" alt="五月荘内観の写真"></div><div class="swiper-slide"><img src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/dammy.png" data-src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/parking.png" class="swiper-lazy" alt="五月荘駐車場の写真"></div><div class="swiper-slide"><img src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/dammy.png" data-src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/satukiso.png" class="swiper-lazy" alt="五月荘外観の写真"></div><div class="swiper-slide"><img src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/dammy.png" data-src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/bed.png" class="swiper-lazy" alt="五月荘内観の写真"></div><div class="swiper-slide"><img src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/dammy.png" data-src="https://kyabetukun.dpdns.org/wp-content/themes/satukiso-theme/img/parking.png" class="swiper-lazy" alt="五月荘駐車場の写真"></div></div>`;
+		
+
+		document.querySelector("img.swiper-load").remove();
+		document.querySelector("div.swiper").insertAdjacentHTML("afterbegin", swiper);
 		new Swiper(".swiper", {
 			slidesPerView: 'auto', //この設定にしないと端見せがバグる
 			slidesPerGroup: 1,

@@ -1,14 +1,7 @@
 <?php get_header(); ?>
 <main>
   <div class="swiper">
-    <div class="swiper-wrapper">
-      <div class="swiper-slide"><img src="<?=esc_url(get_theme_file_uri('/img/dammy.png'))?>" data-src="<?=esc_url(get_theme_file_uri('/img/satukiso.png'))?>" class="swiper-lazy" alt="五月荘外観の写真"></div>
-      <div class="swiper-slide"><img src="<?=esc_url(get_theme_file_uri('/img/dammy.png'))?>" data-src="<?=esc_url(get_theme_file_uri('/img/bed.png'))?>" class="swiper-lazy" alt="五月荘内観の写真"></div>
-      <div class="swiper-slide"><img src="<?=esc_url(get_theme_file_uri('/img/dammy.png'))?>" data-src="<?=esc_url(get_theme_file_uri('/img/parking.png'))?>" class="swiper-lazy" alt="五月荘駐車場の写真"></div>
-      <div class="swiper-slide"><img src="<?=esc_url(get_theme_file_uri('/img/dammy.png'))?>" data-src="<?=esc_url(get_theme_file_uri('/img/satukiso.png'))?>" class="swiper-lazy" alt="五月荘外観の写真"></div>
-      <div class="swiper-slide"><img src="<?=esc_url(get_theme_file_uri('/img/dammy.png'))?>" data-src="<?=esc_url(get_theme_file_uri('/img/bed.png'))?>" class="swiper-lazy" alt="五月荘内観の写真"></div>
-      <div class="swiper-slide"><img src="<?=esc_url(get_theme_file_uri('/img/dammy.png'))?>" data-src="<?=esc_url(get_theme_file_uri('/img/parking.png'))?>" class="swiper-lazy" alt="五月荘駐車場の写真"></div>
-    </div>
+      <img src="<?=esc_url(get_theme_file_uri('/img/dammy.png'))?>" class="swiper-load" alt="読み込み中..."></div>
   </div>
   <div class="main">
     <section class="section">
