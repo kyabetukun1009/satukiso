@@ -3,7 +3,7 @@
 ## 0. 前置き
 
 - **デモURL**  
-  https://kyabetukun.dpdns.org/
+  https://kyabetukun.dpdns.org/satukiso/
 
 - **スクリーンショット**  
   /docs/screenshot/
@@ -103,27 +103,27 @@
 ### 公開ページ一覧
 
 - **トップページ**  
-  https://kyabetukun.dpdns.org/  
+  https://kyabetukun.dpdns.org/satukiso/  
   施設の概要・魅力を端的に伝え、各ページへの導線を配置
 
 - **部屋紹介**  
-  https://kyabetukun.dpdns.org/room/  
+  https://kyabetukun.dpdns.org/satukiso/room/  
   客室・設備情報の詳細掲載
 
 - **利用案内**  
-  https://kyabetukun.dpdns.org/guide/  
+  https://kyabetukun.dpdns.org/satukiso/guide/  
   チェックイン方法、注意事項などを集約
 
 - **アクセス**  
-  https://kyabetukun.dpdns.org/access/  
+  https://kyabetukun.dpdns.org/satukiso/access/  
   Googleマップ埋め込みによる所在地案内
 
 - **よくある質問（FAQ）**  
-  https://kyabetukun.dpdns.org/faq/  
+  https://kyabetukun.dpdns.org/satukiso/faq/  
   利用前の疑問点を事前に解消するためのページ
 
 - **お問い合わせ**  
-  https://kyabetukun.dpdns.org/contact/  
+  https://kyabetukun.dpdns.org/satukiso/contact/  
   宿泊・取材等の問い合わせ窓口
 
 - **外部予約システム（Reserva）**  
@@ -138,16 +138,16 @@
 ### 将来的なページ追加候補
 
 - **利用規約**  
-  https://kyabetukun.dpdns.org/legal/terms/
+  https://kyabetukun.dpdns.org/satukiso/legal/terms/
 
 - **宿泊約款**  
-  https://kyabetukun.dpdns.org/legal/yakkan/
+  https://kyabetukun.dpdns.org/satukiso/legal/yakkan/
 
 - **プライバシーポリシー**  
-  https://kyabetukun.dpdns.org/legal/privacy/
+  https://kyabetukun.dpdns.org/satukiso/legal/privacy/
 
 - **特定商取引法表記**  
-  https://kyabetukun.dpdns.org/legal/tokusho/
+  https://kyabetukun.dpdns.org/satukiso/legal/tokusho/
 
 ---
 
